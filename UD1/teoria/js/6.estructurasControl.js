@@ -9,12 +9,13 @@
 
   edadLuis=parseInt(prompt("Introduce la edad de Luis",""));
 
-  if (edadAna > edadLuis){
+  if (edadAna > edadLuis) {
     console.log("Ana es mayor que Luis.");
     console.log(" Ana tiene "+edadAna+" años y Luis "+ edadLuis);
   }
-  else{
+  else {
     console.log("Ana es menor o de igual edad que Luis.");
     console.log(" Ana tiene "+edadAna+" años y Luis "+ edadLuis);
   }
+
 }
