@@ -25,7 +25,7 @@
     do {
       num1 = parseInt(prompt("Introduce el número 1:"))
       num2 = parseInt(prompt("Introduce el número 2:"))
-    } while (isNaN(num1) || isNaN(num2));
+    } while (isNaN(num1) || isNaN(num2) || num1 <= 0 || num2 <= 0);
     console.log(menorMayorIgual(num1, num2));
   } catch (e) {
     console.error(e)
