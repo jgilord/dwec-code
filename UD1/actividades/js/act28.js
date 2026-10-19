@@ -43,5 +43,5 @@
 
   console.log("\n----------- D -----------");
   let cadenasConB = cadenas.filter((str) => ocString(str, "b") > 0);
-  console.log(cadenasConB.length, cadenasConB)
+  console.log(cadenasConB.length, cadenasConB);
 }
