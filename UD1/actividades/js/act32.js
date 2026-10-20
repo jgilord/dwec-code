@@ -1,6 +1,6 @@
 "use strict"
 {
-  // 31. Programa una función que dada una cadena de texto cuente el número de vocales y consonantes, pe. miFuncion("Hola Mundo") devuelva Vocales: 4, Consonantes: 5
+  // 32. Programa una función que dada una cadena de texto cuente el número de vocales y consonantes, pe. miFuncion("Hola Mundo") devuelva Vocales: 4, Consonantes: 5
 
   function vocalesYConsonantes(string) {
     let res = {vocales: 0, consonantes: 0};

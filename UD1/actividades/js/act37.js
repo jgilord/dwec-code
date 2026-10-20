@@ -1,0 +1,18 @@
+"use strict"
+{
+  // 37. Programa una función que dado un array de números devuelva un objeto con 2 arreglos en el primero almacena los números pares y en el segundo los impares, pe. miFuncion([1,2,3,4,5,6,7,8,9,0]) devolverá {pares: [2,4,6,8,0], impares: [1,3,5,7,9]}
+
+  function arrayParesImpares(array) {
+    let res = null;
+
+    if (array instanceof Array) {
+      res = {pares: [], impares: []};
+      res.pares = array.filter((e) => parseFloat(e)%2===0);
+      res.impares = array.filter((e) => parseFloat(e)%2!==0);
+    }
+
+    return res;
+  }
+
+  console.log(arrayParesImpares([1,2,3,4,5,6,7,8,9,0]));
+}

@@ -28,6 +28,12 @@
   // Se repite n veces = '{n}'
   // Se repite n o más veces = '{n,}'
   // se repite entre n y m veces = '{n,m}'
+  // const emailRegex = /^[a-zA-Z0-9._-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+  // const extractNumbersRegex = /\d+(?:\.\d+)?/g;
+  // const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@#$])[A-Za-z\d@#$]{8,}$/;
+  // const cleanTextRegex = /[^a-zA-Z]/g;
+  // const dateRegex = /^(0[1-9]|[12][0-9]|3[01])\/(0[1-9]|1[0-2])\/\d{4}$/;
+
   
   const regex1 = /.a.o/;
   console.log(regex1.test("Gato") ? "Si" : "No");
