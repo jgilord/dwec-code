@@ -55,4 +55,12 @@
   console.log(Math.ceil(10+Math.random ()*(100-10)));
   // 14 <= x <= 51
   console.log(Math.ceil(14+Math.random ()*(51-14)));
+
+  function numAleatorioDecimal(a, b) {
+    return Math.random() * (b - a) + a;
+  }
+
+  function numAleatorioEntre(a, b) {
+    return Math.floor(Math.random() * (b - a + 1)) + a;
+  }
 }
