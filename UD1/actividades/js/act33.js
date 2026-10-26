@@ -5,7 +5,7 @@
   function nombreValido(string) {
     let res = false;
 
-    if (typeof string === "string" && /^[A-Z][A-Za-z ]+$/.test(string)) {
+    if (typeof string === "string" && /^[A-Za-z ]+$/.test(string)) {
       res = true;
     }
 
