@@ -1,14 +1,31 @@
 <!DOCTYPE html>
-<html lang="en" style="background-color: #212121;">
+<html lang="en" style="background-color: #212121; color: white;">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Prueba de actividades</title>
+  <style>
+    .cUno {
+      width: 50px;
+      text-align: center;
+    }
+    .cHache3 {
+      background-color: yellow;
+    }
+    .cImportante {
+      border-radius: 1rem;
+    }
+    .cContenido {
+      color: orange;
+    }
+  </style>
 </head>
 <body>
+  <h3 id="miH3" class="cHache3 cImportante cContenido">Mi H3</h3>
   <a href="https://google.es/" hidden>Google</a>
+  <p id="pBienvenido">Bienvenido a la UD2</p>
   
-  <ul id="idCiclomotores" class="cListaVehiculos" name="nLista">
+  <!-- <ul id="idCiclomotores" class="cListaVehiculos" name="nLista">
     <li>Vespino ALX</li>
     <li>PIaggio Typhoon 49cc</li>
   </ul>
@@ -23,8 +40,23 @@
     <li>Chug</li>
     <li>Blade</li>
     <li>Dusty Crophopper</li>
-  </ul>
+  </ul> -->
   
-  <script src="./js/2.seleccionElementos.js"></script>
+  <p>Aquí abajo hay un div1 pero no contiene nada al principio:</p>
+  <div id="idDiv1" class="cDiv1">
+    
+  </div>
+
+  <a
+    class="enlace" 
+    data-id="1"
+    data-description="Document Object Model" 
+    href="2.indexEventos.html" 
+    style="color: white ; background-color: brown;"
+  > 
+    DOM 
+  </a>
+  <br>
+  <script src="./js/5.insertarElemento.js"></script>
 </body>
 </html>
