@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evento</title>
+    <style>
+        /* * {
+            margin: 0;
+        }
+        html {
+            height: 100dvh;
+            width: 100dvw;
+        } */
+        body {
+            box-sizing: content-box;
+            margin: 0;
+            height: 100%;
+            width: 100%;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <script>
+        function saludar2() {
+            alert('saludar 2');
+        }
+    </script>
+
+    <p>
+        <button id="idBoton1" onclick="alert('Saludar 1');">
+            Saludar 1
+        </button>
+    </p>
+
+    <p>
+        <button id="idBoton2" onclick="saludar2();">
+            Saludar 2
+        </button>
+    </p>
+
+    <p>
+        <button id="idBoton3" onclick="saludar3();">
+            Saludar 3
+        </button>
+    </p>
+
+    <p>
+        <button id="idBoton4">
+            Saludar 4
+        </button>
+    </p>
+
+    <p>
+        <button id="idBoton5">
+            Saludar 5
+        </button>
+    </p>
+
+    <script src="js/9.objetoEvent.js"></script>
+</body>
+
+</html>
