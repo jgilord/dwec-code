@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es" style="background-color: #212121; color: white;">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UD2 - Actividad 2</title>
+  <style>
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      width: 100%;
+      margin: 2rem 0;
+      gap: 2rem;
+    }
+
+    /* Yo he hecho un div con grid que tenemos practica mañana en diseño y por probar mas que nada */
+    .contenedor {
+      display: grid;
+      
+      background-color: red;
+    }
+
+    .num {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+
+      span {
+        font-size: 18px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      }
+    }
+
+    .num-primo {
+      background-color: lime;
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <button id="botonCalcular">Calcular números primos</button>
+    <button id="botonReiniar">Reiniciar</button>
+  </div>
+  <div class="contenedor"></div>
+  <script src="script.js"></script>
+</body>
+</html>
