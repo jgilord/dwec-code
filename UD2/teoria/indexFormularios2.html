@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es" style="background-color: #212121; color: white;">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teoría UD2: Formularios 2</title>
+  <style>
+    .c-div {
+      border: 1px solid gainsboro;
+      max-width: 400px;
+      padding: 1rem;
+      border-radius: 1rem;
+    }
+
+    input {
+      width: 100%;
+      box-sizing: border-box;
+    }
+  </style>
+</head>
+<body>
+  <div class="c-div">
+    <form method="POST" action="https://formsubmit.co/jgilord0103@g.educaand.es" class="c-form" id="idForm">
+      <label for="idPassword">Contraseña: </label><br>
+      <input type="password" id="idPassword" name="nPassword" minlength="4" maxlength="8" required>
+      <br>
+
+      <label for="idTexto">Texto: </label><br>
+      <input type="text" id="idTexto" name="nTexto" required>
+      <br>
+
+      <label for="idEmail">Email: </label><br>
+      <input type="email" id="idEmail" name="nEmail" required>
+
+      <br><br>
+      <input type="submit" id="idBtnEnviar" value="Clic para enviar">
+    </form>
+  </div>
+
+
+  <script src="js/13.formulariosExt.js"></script>
+</body>
+</html>

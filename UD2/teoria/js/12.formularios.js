@@ -110,4 +110,20 @@
       console.log(`Select ${arraySelect[select.selectedIndex].textContent} selected: arraySelect[select.selectedIndex].textContent=${arraySelect[select.selectedIndex].textContent}`)
     })
   }
+
+  let inputDataList = document.querySelector("#idInputFrutas");
+  let dataList = document.querySelector("#idFrutas");
+
+  if (inputDataList instanceof HTMLInputElement && dataList instanceof HTMLDataListElement) {
+    inputDataList.addEventListener("change", (e) => {
+      console.log(`Input DataList: inputDataList.value=${inputDataList.value}`)
+      // console.log(`Input DataList: ${inputDataList.textContent}`)
+
+      let selectSeleccionado = Array.from(dataList.options).find((e) => e.value === inputDataList.value); 
+
+      if (selectSeleccionado !== undefined) {
+        console.log(`Input DataList: inputDataList.textContent=${selectSeleccionado.textContent}`)
+      }
+    })
+  }
 }
