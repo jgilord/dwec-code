@@ -54,4 +54,28 @@
       })
     })
   }
+
+  let form = document.getElementById("form");
+
+  if (form instanceof HTMLFormElement) {
+    form.addEventListener("submit", (e) => {
+      if (form.selectProvincia.value === "null" || form.selectMunicipio.value === "null") {
+        e.preventDefault();
+        mostrarMensajeError("Debes elegir tanto provincia como municipio para enviar el formulario.", form)
+      }
+    })
+  }
+
+  function mostrarMensajeError(str, elemento) {
+    if (typeof str === "string" && elemento instanceof HTMLElement) {
+      let p = document.createElement("p");
+      p.classList.add("cError");
+      p.textContent = str;
+
+      elemento.insertAdjacentElement("afterend", p);
+      setTimeout( () => {
+        p.remove();
+      }, 3000)
+    }
+  }
 }
