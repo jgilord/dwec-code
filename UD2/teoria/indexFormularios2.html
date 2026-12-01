@@ -16,21 +16,26 @@
       width: 100%;
       box-sizing: border-box;
     }
+
+    .error {
+      color: red;
+      margin: 0;
+    }
   </style>
 </head>
 <body>
   <div class="c-div">
     <form method="POST" action="https://formsubmit.co/jgilord0103@g.educaand.es" class="c-form" id="idForm">
       <label for="idPassword">Contraseña: </label><br>
-      <input type="password" id="idPassword" name="nPassword" minlength="4" maxlength="8" required>
+      <input type="password" id="idPassword" name="nPassword" minlength="4" maxlength="8">
       <br>
 
       <label for="idTexto">Texto: </label><br>
-      <input type="text" id="idTexto" name="nTexto" required>
+      <input type="text" id="idTexto" name="nTexto">
       <br>
 
       <label for="idEmail">Email: </label><br>
-      <input type="email" id="idEmail" name="nEmail" required>
+      <input type="text" id="idEmail" name="nEmail">
 
       <br><br>
       <input type="submit" id="idBtnEnviar" value="Clic para enviar">
