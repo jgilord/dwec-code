@@ -1,0 +1,10 @@
+/* .error {
+  color: red;
+  font-size: 3rem;
+} */
+
+/* He modificado un poquillo la clase para que no moleste tanto, si no se puede pues comentar esta y descomentar la original */
+.error {
+  color: red;
+  font-size: 1rem;
+}
